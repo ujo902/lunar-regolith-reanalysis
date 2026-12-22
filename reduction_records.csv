@@ -1,0 +1,11 @@
+record_id,sample,composition_group,base_material,ilmenite_mass_fraction_added,O2_yield_wt,O2_yield_uncertainty_wt,uncertainty_type,origin,source
+R01,NU-LHT-2M,A,NU-LHT-2M,0.00,0.28,0.04,1 SD of three repeats,terrestrial,"Sargeant et al. 2021, Table 4"
+R02,NU-LHT-2M + 10 wt% ilmenite,B,mixture,0.10,0.89,0.02,single run; propagated measurement uncertainty,terrestrial,"Sargeant et al. 2021, Table 4"
+R03,NU-LHT-2M + 25 wt% ilmenite,C,mixture,0.25,1.89,0.03,single run; propagated measurement uncertainty,terrestrial,"Sargeant et al. 2021, Table 4"
+R04,NU-LHT-2M + 50 wt% ilmenite,D,mixture,0.50,2.50,0.04,single run; propagated measurement uncertainty,terrestrial,"Sargeant et al. 2021, Table 4"
+R05,NU-LHT-2M + 75 wt% ilmenite,E,mixture,0.75,2.75,0.04,single run; propagated measurement uncertainty,terrestrial,"Sargeant et al. 2021, Table 4"
+R06,Ilmenite (~95% pure),F,ilmenite,1.00,3.51,0.05,as tabulated (from Sargeant et al. 2020 raw data),terrestrial,"Sargeant et al. 2021, Table 4"
+R07,NWA 12592 untreated,G,NWA 12592,0.00,0.08,0.01,1 SD of three repeats,lunar,"Sargeant et al. 2021, Table 4"
+R08,NWA 12592 treated,G,NWA 12592,0.00,0.07,0.02,1 SD of three repeats,lunar,"Sargeant et al. 2021, Table 4"
+R09,Apollo 10084,H,10084,0.00,0.94,0.03,1 SD of three repeats,lunar,"Sargeant et al. 2021, Table 4"
+R10,Apollo 60500,I,60500,0.00,0.18,0.02,1 SD of three repeats,lunar,"Sargeant et al. 2021, Table 4"

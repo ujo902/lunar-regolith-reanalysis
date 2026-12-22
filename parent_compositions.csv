@@ -1,0 +1,7 @@
+material,FeO_wt,TiO2_wt,note,source
+NU-LHT-2M,3.59,0.37,total Fe as FeO,"Sargeant et al. 2021, Table 1"
+NWA 12592,3.89,0.17,total Fe as FeO,"Sargeant et al. 2021, Table 1"
+10084,15.66,7.66,total Fe as FeO,"Sargeant et al. 2021, Table 1"
+60500,5.56,0.60,total Fe as FeO,"Sargeant et al. 2021, Table 1"
+ilmenite,44.98,50.02,"ASSUMPTION: 95% stoichiometric FeTiO3 (47.35 FeO, 52.65 TiO2); purity ~95% per Sargeant et al. 2020, composition not reported","Sargeant et al. 2020 (purity only)"
+Chang'E-5 soil,22.5,5.00,bulk XRF; prediction target only,"Li et al. 2022, Table 1"

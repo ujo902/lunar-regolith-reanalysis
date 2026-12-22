@@ -1,0 +1,5 @@
+sample,ilmenite_wt_pct,basis,method,source
+CE5C0800YJFM001-1,4.6,mass (wt%),"XRD, Rietveld whole-pattern fitting (Jade), 20 accumulated scans","Li et al. 2022 Natl Sci Rev 9:nwab188, Supplementary Table 5"
+CE5C0100YJFM002-1,4.3,mass (wt%),"XRD, Rietveld whole-pattern fitting (Jade), 20 accumulated scans","Li et al. 2022, Supplementary Table 5"
+CE5C0100YJFM002-2,4.6,mass (wt%),"XRD, Rietveld whole-pattern fitting (Jade), 20 accumulated scans","Li et al. 2022, Supplementary Table 5"
+mean of three,4.5,mass (wt%),as above,"Li et al. 2022, Supplementary Table 5"
